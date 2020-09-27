@@ -1,4 +1,4 @@
-# Simple docs for _simple decks_
+# Simple docs for simple decks
 Welcome to the documentation for **simple decks**. 
 
 - [MVP List](https://github.com/jshafto/simple-decks/wiki/mvps)
