@@ -19,7 +19,10 @@
     }
   },
   authentication: {
-    id: 1
+    createdAt:"2020-09-28T20:46:10.843Z"
+    email:"demoaccount@example.com"
+    id:118
+    updatedAt:"2020-09-28T22:06:22.105Z"
   },
   errors: {
   }
