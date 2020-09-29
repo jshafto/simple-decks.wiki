@@ -5,7 +5,7 @@
     decks: {
       byId: {
         id: 221
-        name: "Test11"
+        name: "JavaScript Arrays"
         categoryId: 76
         creatorId: 119
         privacy: false
