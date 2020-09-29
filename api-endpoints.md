@@ -15,5 +15,5 @@
 | `/api/cards/:id`                 | `GET`    | gets an existing card            |
 | `/api/cards/:id`                 | `PUT`    | updates an existing card         |
 | `/api/cards/:id`                 | `DELETE` | deletes a card                   |
-| `/api/categories/                | `GET`    | get list of categories           |
+| `/api/categories/`               | `GET`    | get list of categories           |
 | `/api/categories/:id/decks`      | `GET`    | get all decks from category      |
