@@ -53,7 +53,7 @@
     updatedAt: "2020-09-28T22:06:22.105Z",
   },
   ui: {
-    modal: "newDeckModal"
+    modal: "newDeckModal",
     theme: "dark",
   },
   errors: {
