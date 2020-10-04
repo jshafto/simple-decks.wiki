@@ -1,7 +1,7 @@
 # MVP List
 **simple decks** is a minimalist flashcard app that lets you use markdown to create cards.
 
-1. Auth routes (complete)
+1. Auth routes
     - Pages and routes for sign-in, sign-up, and sign-out
     - Once signed in, the landing page and auth forms redirects to a personal dashboard
     - The dashboard view is not available to guests
