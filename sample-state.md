@@ -54,7 +54,7 @@
   },
   ui: {
     modal: "newDeckModal",
-    theme: "dark",
+    darkTheme: true,
   },
   errors: {
   }
